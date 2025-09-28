@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyanshu's Portfolio</title>
+    <link rel="icon" type="image/x-icon"
+        href="./assest/logo.svg">
+
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- Blend Mode Cursor -->
+    <div class="blend-cursor"></div>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <nav class="navbar container">
+            <img href= "./assest/logo.png">
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <p class="hero-subtitle">HELLO, I'M</p>
+                    <h1 class="hero-title">Priyanshu Yadav</h1>
+                    <p class="hero-role">I am <span id="typewriter"></span></p>
+                    <div class="hero-buttons">
+                        <a href="#achievements" class="btn btn-primary">My Achievements</a>
+                        <a href="https://drive.google.com/file/d/1C_5BzY0_vqJ2zVm-7HDvrYQxNBg2zOwE/view?usp=drivesdk"
+                            class="btn btn-primary" target="_blank"><i class="fas fa-file-download"></i> Download
+                            Resume</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-image-wrapper">
+                        <img src="./assest/Hero.png" alt="Harsh Yadav's Photo">
+                        <div class="glow-circle"></div>
+                        <div class="inner-glow"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section (Updated) -->
+        <section id="about" class="about">
+            <div class="container about-container">
+                <h2 class="section-title">About Me.</h2>
+                <div class="about-content">
+
+                    <!-- About Image (Ab Left mein) -->
+                    <div class="about-image">
+                        <img src="./assest/About.png" alt="Harsh Yadav">
+                    </div>
+
+                    <!-- About Text (Ab Right mein) -->
+                    <div class="about-text">
+                        <h3>A Bit About Myself</h3>
+                        <p>
+                            Hi, I'm Priyanshu Yadav, a BBA student from Ghaziabad. I am passionate about learning,
+                            exploring new opportunities, and applying my knowledge to real-world business challenges. I
+                            thrive in dynamic environments and enjoy contributing to projects that create impact.
+                        </p>
+
+                        <!-- Key Highlights -->
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i class="fas fa-bullseye"></i>
+                                <div>
+                                    <h4>Core Focus</h4>
+                                    <p>Team Coordination & Management</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-heartbeat"></i>
+                                <div>
+                                    <h4>Beyond Code</h4>
+                                    <p>Fitness, Sports & Adventure(Travelling)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://drive.google.com/file/d/1C_5BzY0_vqJ2zVm-7HDvrYQxNBg2zOwE/view?usp=drivesdk"
+                            target="_blank" class="btn btn-primary">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container skills-container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-skill="Management">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Management</span>
+                    </div>
+                    <div class="skill-card" data-skill="Strategic Communication">
+                        <i class="fas fa-comments"></i>
+                        <span>Strategic Communication</span>
+                    </div>
+                    <div class="skill-card" data-skill="Team Coordination">
+                        <i class="fas fa-users"></i>
+                        <span>Team Coordination</span>
+                    </div>
+                    <div class="skill-card" data-skill="Time Management">
+                        <i class="fas fa-clock"></i>
+                        <span>Time Management</span>
+                    </div>
+                    <div class="skill-card" data-skill="Social Media Marketing">
+                        <i class="fab fa-facebook-square"></i>
+                        <span>Social Media Marketing</span>
+                    </div>
+                    <div class="skill-card" data-skill="Content Creation">
+                        <i class="fas fa-pen-nib"></i>
+                        <span>Content Creation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Achievements & Certifications Section -->
+        <section id="achievements" class="achievements">
+            <div class="container">
+                <h2 class="section-title">Achievements & Certifications</h2>
+                <div class="projects-grid">
+
+                    <!-- Achievements Card -->
+                    <div class="project-card" data-tilt>
+                        <div class="project-info">
+                            <i class="fas fa-trophy fa-2x" style="color: #f39c12;"></i>
+                            <h3>Achievements</h3>
+                            <ul>
+                                <li>🏅 Presented a <a
+                                        href="https://drive.google.com/file/d/1VkJ6YQk0LhnpkjZ4P2EVMALDedcVPVhq/view?usp=drivesdk"
+                                        target="_blank">Research Paper</a> at<b>6th International Conference / IMS
+                                        Ghaziabad, 2025</b></li>
+                                <li>🥈 Secured <b>2nd</b> place in Marketing Quiz</li>
+                                <li>🥇 Secured <b>1st</b> place in School's Competition</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Certifications Card -->
+                    <div class="project-card" data-tilt>
+                        <div class="project-info">
+                            <i class="fas fa-certificate fa-2x" style="color: #3498db;"></i>
+                            <h3>Certifications</h3>
+                            <h4>Harvard University (Online)</h4>
+                            <ul>
+                                <li><a href="https://drive.google.com/file/d/1FlYAXB8ioEB8U4aib1nDCfuAecRN2AUb/view?usp=drivesdk"
+                                        target="_blank">Leading People</a></li>
+                                <li><a href="https://drive.google.com/file/d/1MeKkhJWE5aCvTZhPNcu_tI4DMDSUCsuo/view?usp=drivesdk"
+                                        target="_blank">Innovation and Creativity</a></li>
+                                <li><a href="https://drive.google.com/file/d/1z28sjUTJhBqYL28NvAKw1W9wfcfhTn_h/view?usp=drivesdk"
+                                        target="_blank">Strategic Thinking</a></li>
+                                <li><a href="https://drive.google.com/file/d/10_6QoxBZevIijGehnwoJloAAm_G2kLWp/view?usp=drivesdk"
+                                        target="_blank">Ethics at Work</a></li>
+                            </ul>
+                            <h4>Coursera</h4>
+                            <ul>
+                                <li><a href="https://drive.google.com/file/d/1h-IjEhGMF5GGute_nSunfL6FL4hyfTX1/view?usp=drivesdk"
+                                        target="_blank">Social Media Marketing</a></li>
+                                <li><a href="https://drive.google.com/file/d/1AEZJuPX5i7oTP4mQwLEyDQp_MZ8caXAt/view?usp=drivesdk"
+                                        target="_blank">Digital Marketing</a></li>
+                                <li><a href="https://drive.google.com/file/d/1NFmwDcNCAO-J6TYKMrXly2dhSV-DmY68/view?usp=drivesdk"
+                                        target="_blank">Introduction to MS Excel</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <!-- Animated Background Blobs -->
+            <div class="contact-bg">
+                <div class="blob blob1"></div>
+                <div class="blob blob2"></div>
+                <div class="blob blob3"></div>
+            </div>
+
+            <div class="container contact-container">
+                <h2 class="section-title">Your Next Marketing Partner</h2>
+                <p class="contact-text">
+                    Passionate about creativity, strategy, and storytelling in marketing.
+                    Let's collaborate on projects, campaigns, or internships and turn ideas into impact!
+                </p>
+
+                <!-- Contact Cards -->
+                <div class="contact-cards">
+                    <!-- Email Card -->
+                    <a href="mailto:priyanshuyadav991756@gmail.com" class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email Me</h3>
+                            <p>priyanshuyadav991756@gmail.com</p>
+                        </div>
+                    </a>
+
+                    <!-- LinkedIn Card -->
+                    <a href="http://linkedin.com/in/priyanshu-yadav-34630a2b2" target="_blank" class="contact-card">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <p>Connect with me</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="http://linkedin.com/in/priyanshu-yadav-34630a2b2" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/priyanshuyadav_0101" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2025 | Designed & Built with ❤️ for Priyanshu by Harsh Yadav</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
